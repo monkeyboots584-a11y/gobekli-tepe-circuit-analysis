@@ -215,7 +215,7 @@ GitHub repository: https://github.com/[username]/gobekli-tepe-circuit-analysis
 ---
 
 ## Acknowledgments
-
+Joachim/Heliothon for UFT4 theoretical framework
 - Sylvester James Gates Jr. for Adinkra code discovery
 - Klaus Schmidt (DAI) for GT archaeological documentation
 - Immanuel Velikovsky for catastrophe evidence compilation
